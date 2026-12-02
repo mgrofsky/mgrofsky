@@ -49,6 +49,8 @@ Early work at NQL in 2001 involved intelligent agents and content aggregation.
 | **Incident Investigator** (private) | An AI investigation workspace that hunts service outages and security incidents across live sources, then turns closed cases into ranked precedents. |
 | **PCI, HIPAA & SOC 2 Mock Auditor** (private) | A read-only AI assessor that audits live cloud, infrastructure as code, and application repos against PCI DSS, HIPAA, and SOC 2, separating documented policy from operating evidence. |
 
+**Live scan example, December 1, 2026:** An authorized Momus scan triggered Winnie's cross-service chain and single-probe rules without a Momus-specific signature. Review confirmed the traffic came from the scanner; nothing was blocked.
+
 <img src="icons/divider-gold.svg" width="100%" alt="">
 
 ## Recent Research & Writing
